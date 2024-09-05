@@ -1,7 +1,7 @@
 - [**Home**](Home): charged rates 🔋
 - [**Notices**](Notices): current costs 💸
   - [Baseline usage](Baseline-usage): allocated limit 🔬
-- [**Announcements**](Announcements): communicated notes 📣
+- [**Announcements**](Announcements): chatting notes 📣
 - [**Statements**](Statements): calendar recurrences 📆
   - [August 2024](August-2024)
   - [July 2024](July-2024)
