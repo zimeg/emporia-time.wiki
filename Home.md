@@ -4,7 +4,7 @@
 provider [PG&E][pge] throughout maintenance of this project** 💰 🔌
 
 - [**Notices**](Notices): Updates around current costs.
-- **Announcements**: Important messages.
+- [**Announcements**](Announcements): Important messages.
 - [**Statements**](Statements): Bills received each month.
 
 > Notes and numbers on costs of kilowatt-hours are specific to the location of
