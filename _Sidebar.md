@@ -3,3 +3,12 @@
   - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Statements**](Statements): calendar recurrences 📆
   - [August 2024](August-2024)
+  - [July 2024](July-2024)
+  - [June 2024](June-2024)
+  - [May 2024](May-2024)
+  - [April 2024](April-2024)
+  - [March 2024](March-2024)
+  - [February 2024](February-2024)
+  - [January 2024](January-2024)
+  - [December 2023](December-2023)
+  - [September 2023](September-2023)
