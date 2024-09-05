@@ -1,4 +1,4 @@
-> **quantified limit** 🔬
+> **counted limit** 🔬
 
 The "[baseline allowance][allowance]" decides the pricing tier based on the
 amount of kWh used and location of use. San Francisco is in the "T" baseline
