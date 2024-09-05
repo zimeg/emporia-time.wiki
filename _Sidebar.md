@@ -1,5 +1,5 @@
 - [**Home**](Home): charged rates 🔋
 - [**Notices**](Notices): current costs 💸
-  - [Baseline allocations](Baseline-allocations): counted limit 🔬
+  - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Statements**](Statements): calendar recurrences 📆
   - [August 2024](August-2024)

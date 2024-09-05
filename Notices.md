@@ -3,7 +3,7 @@
 The latest **[Residential rate plan pricing][plans]** options went live on
 September 1, 2024 with plans that differ in peak time pricing and tiered usage.
 Calculations will assume the **[Tiered Rate Plan (E-1)][plans.E1]** option is
-used below the standard "[baseline allocations](Baseline-allocations)" because
+used while remaining below the standard [baseline usage](Baseline-usage) because
 that's easiest to think about:
 
 ```
