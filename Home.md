@@ -3,9 +3,9 @@
 **These pages document a personal financial relationship with the utilities
 provider [PG&E][pge] throughout maintenance of this project** 💰 🔌
 
-- **Statements**: Bills received each month.
-- **Announcements**: Important messaging.
-- **Notices**: Updates around costs.
+- [**Notices**](Notices): Updates around current costs.
+- **Announcements**: Important messages.
+- [**Statements**](Statements): Bills received each month.
 
 > Notes and numbers on costs of kilowatt-hours are specific to the location of
 > the maintainer (San Francisco, USA), as well as other messaging from PG&E.

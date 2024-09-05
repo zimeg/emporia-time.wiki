@@ -1,3 +1,4 @@
 - [**Home**](Home): charged rates 🔋
+- [**Notices**](Notices): current costs 💸
 - [**Statements**](Statements): calendar recurrences 📆
   - [August 2024](August-2024)
