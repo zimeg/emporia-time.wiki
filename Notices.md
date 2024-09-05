@@ -3,7 +3,8 @@
 The latest **[Residential rate plan pricing][plans]** options went live on
 September 1, 2024 with plans that differ in peak time pricing and tiered usage.
 Calculations will assume the **[Tiered Rate Plan (E-1)][plans.E1]** option is
-used below a "baseline allocation" because that's easiest to think about:
+used below the standard "[baseline allowances](Baseline-allowances)" because
+that's easiest to think about:
 
 ```
 $0.39/kWh
