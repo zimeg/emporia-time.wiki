@@ -1,4 +1,4 @@
-# Charged rates
+> **charged rates** 🔋
 
 **These pages document a personal financial relationship with the utilities provider [PG&E][pge] throughout maintenance of this project** 💰 🔌
 
