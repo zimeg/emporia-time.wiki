@@ -20,7 +20,7 @@ made up of the following new renewable resources averaged annually.
 | Solar         | 50%                        | California          |
 | Wind          | 50%                        | California          |
 
-**Total Green-e® Energy Certified Renewables: 100%**
+**Total Green-e Energy Certified Renewables: 100%**
 
 1. These figures reflect the renewables that we have contracted to provide.
    Actual figures may vary according to resource availability. We will annually
