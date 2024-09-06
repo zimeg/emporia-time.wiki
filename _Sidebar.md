@@ -2,6 +2,15 @@
 - [**Notices**](Notices): current costs 💸
   - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Announcements**](Announcements): chatting notes 📣
+  - [Rate increase](Rate-increase-2024.07.03) 2024.07.03
+  - [Heat wave](Heat-wave-2024.07.01) 2024.07.01
+  - [Plan options](Plan-options-2024.06.26) 2024.06.26
+  - [Earth month](Earth-month-2024.04.04) 2024.04.04
+  - [Climate credit](Climate-credit-2024.04.02) 2024.04.02
+  - [Renewable forecast](Renewable-forecast-2024.03.26) 2024.03.26
+  - [Saving tips](Saving-tips-2024.01.10) 2024.01.10
+  - [Climate credit](Climate-credit-2023.10.03) 2023.10.03
+  - [Rate increase](Rate-increase-2023.09.19) 2023.09.19
 - [**Statements**](Statements): calendar recurrences 📆
   - [August 2024](August-2024)
   - [July 2024](July-2024)
