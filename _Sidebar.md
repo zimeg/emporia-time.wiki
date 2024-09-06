@@ -12,13 +12,13 @@
   - [Climate credit](Climate-credit-2023.10.03) 2023.10.03
   - [Rate increase](Rate-increase-2023.09.19) 2023.09.19
 - [**Statements**](Statements): calendar recurrences 📆
-  - [August 2024](August-2024)
-  - [July 2024](July-2024)
-  - [June 2024](June-2024)
-  - [May 2024](May-2024)
-  - [April 2024](April-2024)
-  - [March 2024](March-2024)
-  - [February 2024](February-2024)
-  - [January 2024](January-2024)
-  - [December 2023](December-2023)
-  - [September 2023](September-2023)
+  - [August 2024](August-2024) $47.77
+  - [July 2024](July-2024) $47.37
+  - [June 2024](June-2024) $55.60
+  - [May 2024](May-2024) $45.59
+  - [April 2024](April-2024) $0.00
+  - [March 2024](March-2024) $58.34
+  - [February 2024](February-2024) $53.89
+  - [January 2024](January-2024) $41.03
+  - [December 2023](December-2023) $47.71
+  - [September 2023](September-2023) $42.78
