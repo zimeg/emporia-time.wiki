@@ -57,7 +57,7 @@ resilience in every loaf.
 
 🟦 [Learn More About Rize Up Bakery][rizeup]
 
-> 🎃
+> 🛋️
 
 ## Climate Credit on Your October Bill
 
