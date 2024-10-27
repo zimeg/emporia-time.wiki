@@ -24,7 +24,7 @@ help you pay, and how to go paperless.
 Pay your way. Set up online payments, pay by phone, pay multiple bills at once,
 and more.
 
-[**Set Up Notifications and Alerts**][pge]
+[**Set Up Notifications and Alerts**][alerts]
 
 Enroll in billing and payment notifications to stay informed.
 
@@ -32,6 +32,7 @@ Enroll in billing and payment notifications to stay informed.
 
 View our most recent bill inserts including safety and rate change information.
 
+[alerts]: https://www.pge.com/alerts
 [billing]: https://www.pge.com/en/account/billing-and-assistance.html
 [inserts]: https://www.pge.com/en/account/billing-and-assistance/bill-inserts.html
 [options]: https://www.pge.com/en/account/billing-and-assistance/pay-my-bill.html
