@@ -12,8 +12,9 @@ Based on your feedback, a [new pge.com account][new] is now in the works.
 
 Your new account will have improved security, so you’ll have to verify your
 contact information.
-[Confirm your phone and email before November 18, 2024.][account] If you don’t,
-you could lose the ability to sign in to pge.com and will have to call us.
+**[Confirm your phone and email before November 18, 2024.][account] If you
+don’t, you could lose the ability to sign in to pge.com and will have to call
+us.**
 
 ## [How it works:][account]
 
