@@ -2,6 +2,7 @@
 - [**Notices**](Notices): current costs 💸
   - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Announcements**](Announcements): chatting notes 📣
+  - [Power lines](Power-lines-2024.10.05) 2024.10.05
   - [Climate credit](Climate-credit-2024.10.01) 2024.10.01
   - [Rate increase](Rate-increase-2024.07.03) 2024.07.03
   - [Heat wave](Heat-wave-2024.07.01) 2024.07.01
