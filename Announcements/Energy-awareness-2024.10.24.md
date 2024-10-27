@@ -18,7 +18,7 @@ also a time to learn and take action:
 Thank you for doing your part this October, and for being a CleanPowerSF
 customer!
 
-> 🎡
+> 🌾
 
 _A photo of Oasis Power Partners, a wind project in Kern County that currently
 serves CleanPowerSF customers. Gonzaga Ridge will also provide reliable, clean
