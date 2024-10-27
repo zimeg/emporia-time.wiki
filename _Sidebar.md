@@ -2,6 +2,7 @@
 - [**Notices**](Notices): current costs 💸
   - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Announcements**](Announcements): chatting notes 📣
+  - [Account update](Account-update-2024.10.27) 2024.10.27
   - [Energy awareness](Energy-awareness-2024.10.24) 2024.10.24
   - [Tree work](Tree-work-2024.10.24) 2024.10.24
   - [Account update](Account-update-2024.10.19) 2024.10.19
