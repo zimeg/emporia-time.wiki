@@ -1,4 +1,4 @@
-> **PG&E** 🟦: PG&E Bill Ready Notification
+> 🟦 **PG&E Bill Ready Notification**
 
 Your paperless bill for account ending in `******1234-0` is now available.
 
