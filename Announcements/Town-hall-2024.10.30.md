@@ -30,7 +30,7 @@ to attend this meeting.
 For more information on how you and your family can plan for and stay safe
 during an emergency, please visit [safetyactioncenter.pge.com][safety]
 
-**[View this webinar and past recordings][webinars]**
+**[View this webinar and past recordings][recordings]**
 
 Add this virtual event to your calendar
 
