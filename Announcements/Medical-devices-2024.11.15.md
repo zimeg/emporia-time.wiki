@@ -1,6 +1,4 @@
-> **PG&E** 🟦
-
-> Does someone in your home rely on power for medical needs?
+> 🟦 **PG&E**: Does someone in your home rely on power for medical needs?
 
 😷
 
