@@ -24,8 +24,8 @@ leadership team, including Regional Vice President, Jake Zigelman.
 - Savings programs and how you can save on your bills this winter
 - Tips and resources to keep you safe
 
-Please reach out to [webinars@pge.com][webinars] if you need an ADA reasonable accommodation
-to attend this meeting.
+Please reach out to [webinars@pge.com][webinars] if you need an ADA reasonable
+accommodation to attend this meeting.
 
 For more information on how you and your family can plan for and stay safe
 during an emergency, please visit [safetyactioncenter.pge.com][safety]
