@@ -2,7 +2,7 @@
 - [**Notices**](Notices): current costs 💸
   - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Announcements**](Announcements): chatting notes 📣
-  - [Scam alert](Scam-alert-2024.11.18.md) 2024.11.18
+  - [Scam alert](Scam-alert-2024.11.18) 2024.11.18
   - [Medical devices](Medical-devices-2024.11.15) 2024.11.15
   - [Town hall](Town-hall-2024.11.13) 2024.11.13
   - [Town hall](Town-hall-2024.10.30) 2024.10.30
