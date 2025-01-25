@@ -2,7 +2,7 @@
 - [**Notices**](Notices): current costs 💸
   - [Baseline usage](Baseline-usage): allocated limit 🔬
 - [**Announcements**](Announcements): chatting notes 📣
-  - [Winter tips](Winter-tips-2024.12.31) 2024.12.21
+  - [Winter tips](Winter-tips-2024.12.31) 2024.12.31
   - [Winter safety](Winter-safety-2024.12.21) 2024.12.21
   - [Energy sources](Energy-sources-2024.12.20) 2024.12.20
   - [Winter prep](Winter-prep-2024.12.12) 2024.12.12
