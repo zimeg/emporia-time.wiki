@@ -18,4 +18,10 @@ business last year.
 **Learn more** about our clean energy sources at
 [cleanpowersf.org/pcl2023][sources].
 
+🌿 Energy certified
+
+**SuperGreen** and **SuperGreen Saver** are Green-e(r) Energy certified and meet
+the environmental and consumer protection standards set forth by the nonprofit
+Center for Resource Solutions.
+
 [sources]: https://www.cleanpowersf.org/pcl2023?recipientid=contact-604fbe4384f3ec11bb3d00224806c632-3a6111ec5e6344a09e50253fbfa88d7c&esid=5bfefc5a-6bbd-ef11-b8e8-000d3a3133e3
