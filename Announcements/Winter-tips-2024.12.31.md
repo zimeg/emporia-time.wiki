@@ -47,7 +47,7 @@ PG&E offers financial assistance programs including giving you more time to pay.
 
 [See if you qualify][assistance]
 
-[alert]: https://www.pge.com/bill-forecast-alert
-[assistance]: https://www.pge.com/financial-assistance
-[checkup]: https://www.pge.com/home-energy-checkup
-[tips]: https://www.pge.com/winter-tips
+[alert]: https://www.pge.com/en/account/manage-my-account/online-account-preferences/bill-forecast-alert.html
+[assistance]: https://www.pge.com/en/account/billing-and-assistance.html
+[checkup]: https://www.pge.com/en/save-energy-and-money/energy-usage-and-tips/residential-energy-savings-tips/home-energy-checkup.html
+[tips]: https://www.pge.com/en/save-energy-and-money/energy-usage-and-tips/residential-energy-savings-tips/winter-energy-savings-tips.html
