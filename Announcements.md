@@ -5,6 +5,7 @@ Some messages include changes to pricing and will be referenced elsewhere.
 
 Messages arrive in reverse chronologicals as follows:
 
+- [Energy advisor](Energy-advisor-2026.05.19) 2026.05.19
 - [Utility scams](Utility-scams-2026.05.16) 2026.05.16
 - [Winter tips](Winter-tips-2024.12.31) 2024.12.31
 - [Winter safety](Winter-safety-2024.12.21) 2024.12.21
