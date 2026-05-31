@@ -1,10 +1,10 @@
-# :large_blue_square: Energy Advisor
+# 🟦 Energy Advisor
 
-&gt; May 2026
+> May 2026
 
 ## Explore tools to help manage bills
 
-&gt; Bill management
+> Bill management
 
 From payment options to energy-saving resources, PG&amp;E's bill management tools help you stay on top of your expenses and manage energy costs all year long.
 
@@ -12,7 +12,7 @@ From payment options to energy-saving resources, PG&amp;E's bill management tool
 
 ## Skip the gas pump
 
-&gt; Electric vehicles
+> Electric vehicles
 
 Did you know you can save on fuel costs by as much as **54%**? With less maintenance, you can save up to **$10,000** over the life of a car.
 
@@ -20,7 +20,7 @@ Did you know you can save on fuel costs by as much as **54%**? With less mainten
 
 ## Save an average of $350 a year
 
-&gt; Energy efficiency
+> Energy efficiency
 
 With the free **HomeIntel** program you can see how you use energy at home and get help from an energy coach to lower bills.
 
@@ -34,7 +34,7 @@ Are you on the lowest-cost rate plan for how your household uses energy? Find ou
 
 ## Faster, more precise cooking
 
-&gt; Electrification
+> Electrification
 
 **PG&amp;E's David McCulloch** sits down with **Chef Darryl Bell of Stateline Road Smokehouse** to show how electric induction delivers speed, precision, and bold barbecue flavor.
 
@@ -42,7 +42,7 @@ Are you on the lowest-cost rate plan for how your household uses energy? Find ou
 
 ## Finance home upgrades
 
-&gt; Financing
+> Financing
 
 Homeowners and renters can make energy-saving upgrades with help from **GoGreen Financing**. Up to 30% of your home loan amount can apply to non-energy upgrades.
 
