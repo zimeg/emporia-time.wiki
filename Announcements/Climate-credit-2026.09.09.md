@@ -1,7 +1,7 @@
 # A Message from the California Public Utilities Commission (CPUC)
 
 
-&gt; California Climate Credit Bill Relief from the Cap-and-Invest Program
+> 🐻 California Climate Credit Bill Relief from the Cap-and-Invest Program
 
 This September, the electric credit identified as the "California Climate Credit" will automatically apply to your utility bill. Your household and millions of others throughout the State will receive a similar credit on their utility bill.
 
@@ -9,7 +9,7 @@ We recently let you know that, starting in 2026, as part of a statewide mandate 
 
 The California Climate Credit is designed to help utility customers during the transition to a more sustainable future and is a direct result of California's nation-leading Cap-and-Invest Program that requires polluters to pay for climate pollution.
 
-PG&amp;E households will automatically receive the Climate Credit on their utility bill:
+PG&E households will automatically receive the Climate Credit on their utility bill:
 
 - Electric credit: **$36.18** (in August and September 2026)
 - Natural gas credit: **$46.26** (was distributed in April 2026)
@@ -17,8 +17,8 @@ PG&amp;E households will automatically receive the Climate Credit on their utili
 
 Since 2014, the CPUC calculates PG&amp;E residential customers have received nearly $1,183 in California Climate Credits, totaling $15.2 billion in Cap-and-Invest Program cumulative benefits statewide.
 
-For more information about the Climate Credit, visit [<http://www.cpuc.ca.gov/climatecredit|www.cpuc.ca.gov/climatecredit>](<https://www.cpuc.ca.gov/climatecredit>).
+For more information about the Climate Credit, visit [www.cpuc.ca.gov/climatecredit](https://www.cpuc.ca.gov/climatecredit).
 
-For more information about additional programs that are funded by the Cap-and-Invest Program to reduce carbon pollution, improve public health and the environment, and provide meaningful benefits to the most disadvantaged communities, visit [<http://www.caclimateinvestments.ca.gov|www.caclimateinvestments.ca.gov>](<https://www.caclimateinvestments.ca.gov>).
+For more information about additional programs that are funded by the Cap-and-Invest Program to reduce carbon pollution, improve public health and the environment, and provide meaningful benefits to the most disadvantaged communities, visit [www.caclimateinvestments.ca.gov](https://www.caclimateinvestments.ca.gov).
 
-Still have questions? Visit PG&amp;E's [Help Center](<https://pge.com>) for general support, ways to save energy, reduce costs on monthly bills, and contribute to building a sustainable future.
+Still have questions? Visit PG&E's [Help Center](https://pge.com) for general support, ways to save energy, reduce costs on monthly bills, and contribute to building a sustainable future.
