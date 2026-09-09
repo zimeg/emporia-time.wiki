@@ -1,6 +1,5 @@
 # A Message from the California Public Utilities Commission (CPUC)
 
-
 > 🐻 California Climate Credit Bill Relief from the Cap-and-Invest Program
 
 This September, the electric credit identified as the "California Climate Credit" will automatically apply to your utility bill. Your household and millions of others throughout the State will receive a similar credit on their utility bill.
