@@ -5,6 +5,7 @@ Some messages include changes to pricing and will be referenced elsewhere.
 
 Messages are listed in reverse chronological order:
 
+- [Budget billing](Budget-billing-2026.09.09) 2026.09.09
 - [Climate credit](Climate-credit-2026.08.31) 2026.08.31
 - [Wildfire safety](Wildfire-safety-2026.08.29) 2026.08.29
 - [Energy advisor](Energy-advisor-2026.05.19) 2026.05.19
