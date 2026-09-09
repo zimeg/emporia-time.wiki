@@ -4,8 +4,7 @@
 
 [See your estimated amount](https://myaccount.pge.com/myaccount/s/)
 
-Your energy bill doesn't have to go up with the summer temperatures. Enroll in PG&E's Budget Billing today and average out your monthly charges.
-:bar_chart:
+Your energy bill doesn't have to go up with the summer temperatures. Enroll in PG&E's Budget Billing today and average out your monthly charges. :bar_chart:
 
 ## PG&E's Budget Billing is a great way to reduce the impact of seasonal spikes.
 
