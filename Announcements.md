@@ -5,6 +5,7 @@ Some messages include changes to pricing and will be referenced elsewhere.
 
 Messages arrive in reverse chronologicals as follows:
 
+- [Wildfire safety](Wildfire-safety-2026.09.09) 2026.09.09
 - [Climate credit](Climate-credit-2026.08.31) 2026.08.31
 - [Energy advisor](Energy-advisor-2026.05.19) 2026.05.19
 - [Utility scams](Utility-scams-2026.05.16) 2026.05.16
