@@ -14,7 +14,7 @@ PG&E households will automatically receive the Climate Credit on their utility b
 - Natural gas credit: **$46.26** (was distributed in April 2026)
 - In 2026, combined use customers will receive a total credit of **$118.62**
 
-Since 2014, the CPUC calculates PG&amp;E residential customers have received nearly $1,183 in California Climate Credits, totaling $15.2 billion in Cap-and-Invest Program cumulative benefits statewide.
+Since 2014, the CPUC calculates PG&E residential customers have received nearly $1,183 in California Climate Credits, totaling $15.2 billion in Cap-and-Invest Program cumulative benefits statewide.
 
 For more information about the Climate Credit, visit [www.cpuc.ca.gov/climatecredit](https://www.cpuc.ca.gov/climatecredit).
 
